@@ -1,7 +1,9 @@
 from flask import Flask, jsonify
 from flask_sqlalchemy import SQLAlchemy
+from flask_cors import CORS
 
 app = Flask(__name__)
+CORS(app)  # allow all origins
 
 # Configure MySQL (using PyMySQL driver)
 app.config['SQLALCHEMY_DATABASE_URI'] = 'mysql+pymysql://root:WJYcgGKGPKyztMlQquWmXAUTzjaktImg@shuttle.proxy.rlwy.net:27607/railway'
